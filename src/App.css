@@ -1,0 +1,223 @@
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.intro {
+  align-items: end;
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) 320px;
+}
+
+.eyebrow {
+  color: #577064;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  color: #111827;
+  line-height: 1.08;
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 76px);
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 26px;
+}
+
+h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.lede {
+  color: #4b5563;
+  font-size: 19px;
+  max-width: 680px;
+  margin-top: 14px;
+}
+
+.trend-note {
+  background: #eef6f0;
+  border: 1px solid #c7d8cb;
+  border-radius: 8px;
+  color: #2d4738;
+  display: grid;
+  gap: 8px;
+  padding: 18px;
+}
+
+.workspace {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 380px minmax(0, 1fr);
+}
+
+.panel,
+.plan article,
+.runbook,
+pre {
+  background: #ffffff;
+  border: 1px solid #d9e0da;
+  border-radius: 8px;
+}
+
+.panel {
+  align-self: start;
+  display: grid;
+  gap: 18px;
+  padding: 20px;
+}
+
+label,
+fieldset {
+  border: 0;
+  color: #374151;
+  display: grid;
+  font-size: 14px;
+  font-weight: 700;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+textarea,
+input {
+  background: #f8faf8;
+  border: 1px solid #cfd8d1;
+  border-radius: 6px;
+  color: #111827;
+  font: inherit;
+  padding: 12px;
+  resize: vertical;
+}
+
+textarea:focus,
+input:focus,
+button:focus-visible {
+  outline: 3px solid #9ac6a8;
+  outline-offset: 2px;
+}
+
+legend {
+  margin-bottom: 8px;
+}
+
+button {
+  border: 0;
+  border-radius: 6px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.segments {
+  background: #eef2ef;
+  border-radius: 8px;
+  display: grid;
+  gap: 4px;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 4px;
+}
+
+.segments button,
+.examples button {
+  background: transparent;
+  color: #405047;
+  padding: 10px;
+}
+
+.segments .active {
+  background: #1f6f43;
+  color: #ffffff;
+}
+
+.examples {
+  display: grid;
+  gap: 8px;
+}
+
+.examples button {
+  border: 1px solid #d8e0da;
+  text-align: left;
+}
+
+.plan {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.plan-header {
+  align-items: start;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.copy-button {
+  background: #111827;
+  color: #ffffff;
+  min-width: 86px;
+  padding: 10px 16px;
+}
+
+.grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+article {
+  padding: 18px;
+}
+
+ul,
+ol {
+  color: #374151;
+  margin: 0;
+  padding-left: 20px;
+}
+
+li + li {
+  margin-top: 10px;
+}
+
+pre {
+  color: #1f2937;
+  font: 13px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  margin: 0;
+  overflow: auto;
+  padding: 18px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    padding: 24px;
+  }
+
+  .intro,
+  .workspace,
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro {
+    align-items: start;
+  }
+}
